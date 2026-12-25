@@ -1,633 +1,344 @@
 <!DOCTYPE html>
-<html lang="en-US">
-
+<html lang="en" data-theme="dark" data-accent="sky">
   <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>ASHEK ELAHE</title>
-
-    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/latest/css/font-awesome.min.css" rel="stylesheet">
-    <link href="./css/css" rel="stylesheet">
-    <link href="./css/font-awesome.min.css" rel="stylesheet">
-    <link href="./css/aos.css" rel="stylesheet">
-    <link href="./css/bootstrap.min.css" rel="stylesheet">
-    <link href="./css/main.css" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="images/ashek.png">
+    <title>Ashek Elahe | Senior Software Engineer, Flutter</title>
+    <meta name="description" content="Ashek Elahe is a senior software engineer in Budapest who builds cross-platform Flutter apps and the APIs behind them.">
+    <meta name="theme-color" content="#081528">
+    <link rel="canonical" href="https://ashek.dev/">
+    <link rel="icon" type="image/png" href="images/ashek.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ashek.dev/">
+    <meta property="og:title" content="Ashek Elahe | Senior Software Engineer">
+    <meta property="og:description" content="Ashek Elahe is a senior software engineer in Budapest who builds cross-platform Flutter apps and the APIs behind them.">
+    <meta property="og:image" content="https://ashek.dev/images/ashek.png">
+    <meta name="twitter:card" content="summary">
+    <script>
+      // Runs before paint so a saved theme never flashes.
+      (function (root) {
+        root.classList.add("js");
+        try {
+          if (localStorage.getItem("theme") === "light") root.dataset.theme = "light";
+          var accent = localStorage.getItem("accent");
+          if (/^(sky|coral|mango|mint)$/.test(accent)) root.dataset.accent = accent;
+        } catch (e) {}
+      })(document.documentElement);
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&family=Unbounded:wght@600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Ashek Elahe",
+        "jobTitle": "Senior Software Engineer",
+        "url": "https://ashek.dev/",
+        "image": "https://ashek.dev/images/ashek.png",
+        "address": { "@type": "PostalAddress", "addressLocality": "Budapest", "addressCountry": "HU" },
+        "knowsAbout": ["Flutter", "Dart", "Mobile app development", "API integration", "CI/CD"],
+        "sameAs": ["https://github.com/ashek-elahe", "https://linkedin.com/in/ashek-elahe"]
+      }
+    </script>
   </head>
 
-  <body id="top" oncontextmenu="return false;" data-aos-easing="ease" data-aos-duration="400" data-aos-delay="0"> 
-    <header>
-      <div class="profile-page sidebar-collapse">
-        <nav class="navbar navbar-expand-lg fixed-top bg-primary navbar-transparent" color-on-scroll="400">
-          <div class="container">
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-            <div class="navbar-translate"><a class="navbar-brand" href="#" rel="tooltip" data-original-title="" title="">ASHEK</a>
-              <button class="navbar-toggler navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-bar bar1"></span><span class="navbar-toggler-bar bar2"></span><span class="navbar-toggler-bar bar3"></span></button>
-            </div>
+    <svg hidden>
+      <symbol id="i-out" viewBox="0 0 24 24"><path d="M8 16 17 7M9 7h8v8"/></symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 0 1 6 0"/></symbol>
+      <symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 12h18a9 9 0 0 1-6 8H9a9 9 0 0 1-6-8zM9 8c0-2 2-2 2-4M14 8c0-2 2-2 2-4"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.500v-9zM4 7.500l8 4.500 8-4.500M12 12v9"/></symbol>
+      <symbol id="i-pill" viewBox="0 0 24 24"><path d="M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z"/></symbol>
+      <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 10v10h16V10M3 10l2-6h14l2 6zM10 20v-6h4v6"/></symbol>
+      <symbol id="i-shirt" viewBox="0 0 24 24"><path d="m8 4-5 3 2 5 2-1v9h10v-9l2 1 2-5-5-3a4 4 0 0 1-8 0z"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3h10v18H7zM11 18h2"/></symbol>
+      <symbol id="i-lamp" viewBox="0 0 24 24"><path d="M8 4h8l3 9H5zM12 13v7M8 20h8"/></symbol>
+      <symbol id="i-watch" viewBox="0 0 24 24"><path d="M9 7V3h6v4M9 17v4h6v-4M12 10v2l1.500 1M17 12a5 5 0 1 1-10 0 5 5 0 0 1 10 0z"/></symbol>
+      <symbol id="i-table" viewBox="0 0 24 24"><path d="M3 8h18M6 8v11M18 8v11M9 8V5h6v3"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><path d="M16 11a5 5 0 1 1-10 0 5 5 0 0 1 10 0zM15 15l5 5"/></symbol>
+    </svg>
 
-            <div class="collapse navbar-collapse justify-content-end" id="navigation">
-              <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link smooth-scroll" href="#about">About</a></li>
-                <li class="nav-item"><a class="nav-link smooth-scroll" href="#skill">Skills</a></li>
-                <li class="nav-item"><a class="nav-link smooth-scroll" href="#portfolio">Portfolio</a></li>
-                <li class="nav-item"><a class="nav-link smooth-scroll" href="#education">Education</a></li>
-                <li class="nav-item"><a class="nav-link smooth-scroll" href="#contact">Contact</a></li>
-              </ul>
-            </div>
-
-          </div>
+    <header class="top">
+      <div class="wrap">
+        <a class="brand" href="#top">Ashek Elahe</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav id="nav" aria-label="Main">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
         </nav>
+        <div class="tools">
+          <button class="tool" type="button" data-open-palette>Search <kbd>Ctrl K</kbd></button>
+          <button class="tool" type="button" data-toggle-theme>Light mode</button>
+        </div>
       </div>
     </header>
 
-    <div class="page-content">
-      <div>
-
-        <div class="profile-page">
-          <div class="wrapper">
-            <div class="page-header page-header-small" filter-color="green">
-              <div class="page-header-image" data-parallax="true" style="background-image: url(./images/cover.jpeg); transform: translate3d(0px, 0px, 0px);"></div>
-              <div class="container">
-                <div class="content-center">
-                  <div class="cc-profile-image"><a href="#"><img src="./images/ashek.png" alt="Image"></a></div>
-                  <div class="h2 title">Senior Software Engineer</div>
-                  <p class="category text-white">Mobile App Developer (Flutter)</p><a class="btn btn-primary smooth-scroll mr-2 aos-init aos-animate" href="#contact" data-aos="zoom-in" data-aos-anchor="data-aos-anchor">Hire Me</a><a class="btn btn-primary aos-init aos-animate" href="AshekElaheCV.pdf" target="_blank" data-aos="zoom-in" data-aos-anchor="data-aos-anchor">Download CV</a>
-                </div>
-              </div>
-              <div class="section">
-                <div class="container">
-                  <div class="button-container">
-                    <a class="btn btn-default btn-round btn-lg btn-icon" href="http://facebook.com/ashek.official" target="_blank" rel="tooltip" title="" data-original-title="Follow me on Facebook"><i class="fa fa-facebook"></i></a>
-                    <a class="btn btn-default btn-round btn-lg btn-icon" href="https://twitter.com/ElaheAshek" target="_blank" rel="tooltip" title="" data-original-title="Follow me on Twitter"><i class="fa fa-twitter"></i></a>
-                    <a class="btn btn-default btn-round btn-lg btn-icon" href="https://www.instagram.com/ashek_elahe" target="_blank" rel="tooltip" title="" data-original-title="Follow me on Instagram"><i class="fa fa-instagram"></i></a>
-                    <a class="btn btn-default btn-round btn-lg btn-icon" href="https://github.com/ashek-elahe" target="_blank" rel="tooltip" title="" data-original-title="Follow me on LinkedIn"><i class="fa fa-github"></i></a>
-                    <a class="btn btn-default btn-round btn-lg btn-icon" href="https://linkedin.com/in/ashek-elahe" target="_blank" rel="tooltip" title="" data-original-title="Follow me on LinkedIn"><i class="fa fa-linkedin"></i></a>
-                  </div>
-                </div>
-              </div>
-            </div>
+    <div class="progress" aria-hidden="true"></div>
+    <main id="main">
+      <div class="backdrop" aria-hidden="true"><canvas id="dots"></canvas></div>
+      <section class="hero wrap" id="top">
+        <div class="intro">
+          <div class="who">
+            <img src="images/ashek.png" alt="Portrait of Ashek Elahe" width="443" height="443">
+            <p class="badge">Available for opportunities</p>
+          </div>
+          <h1><span class="mask"><span>Ashek</span></span> <span class="mask"><span>Elahe</span></span></h1>
+          <p class="role">Senior Software Engineer</p>
+          <p class="lead">I build cross-platform Flutter apps and the APIs behind them, and I’ve led a twelve-member team doing it. Based in Budapest, Hungary.</p>
+          <div class="actions">
+            <a class="btn" href="#contact">Get in touch</a>
+            <a class="btn btn-line" href="AshekElaheCV.pdf" target="_blank" rel="noopener">Download CV</a>
           </div>
         </div>
 
-        <div class="section" id="about">
-          <div class="container">
-            <div class="card aos-init" data-aos="fade-up" data-aos-offset="10">
-              <div class="row">
-                <div class="col-lg-6 col-md-12">
-                  <div class="card-body">
-                    <div class="h4 mt-0 title">About</div>
-                    <p>Hello! This is Ashek Elahe, professional mobile application developer.</p>
-                    <p>I’m self motivated, like to work hard, creative thinking and do anything with satisfaction. 
-                      Continuously discover, evaluate and implement new technologies to maximize development efficiency. 
-                      Design and build advanced application for mobile platform.
-                      I like to work hard with full dedication for the achievement of organization objective under satisfying job contact, 
-                      hence enhancing my skill and knowledge and ready to learn new things.
-                    </p>
-                  </div>
-                </div>
-                <div class="col-lg-6 col-md-12">
-                  <div class="card-body">
-                    <div class="h4 mt-0 title">Basic Information</div>
-                    <div class="row">
-                      <div class="col-sm-4"><strong class="text-uppercase">Age:</strong></div>
-                      <div class="col-sm-8"><span id="age" data-birthdate="1999-03-13">23</span></div>
-                    </div>
-                    <div class="row mt-3">
-                      <div class="col-sm-4"><strong class="text-uppercase">Email:</strong></div>
-                      <div class="col-sm-8">ashekelahe.me@gmail.com</div>
-                    </div>
-                    <div class="row mt-3">
-                      <div class="col-sm-4"><strong class="text-uppercase">Phone:</strong></div>
-                      <div class="col-sm-8">+8801879-762951</div>
-                    </div>
-                    <div class="row mt-3">
-                      <div class="col-sm-4"><strong class="text-uppercase">Address:</strong></div>
-                      <div class="col-sm-8">House 46-47, Road 2/A, Block D, Mirpur 12, Dhaka</div>
-                    </div>
-                  </div>
-                </div>
-              </div>
+        <div class="lab">
+          <div class="editor">
+            <div class="editor-bar"><span>main.dart</span><button type="button" id="reload">Next app</button></div>
+            <div class="code">
+              <div><i>void</i> <b>main</b>() =&gt; <b>runApp</b>(</div>
+              <div class="in1"><em>Portfolio</em>(</div>
+              <div class="in2"><label for="c-accent">accent</label>: Colors.<select id="c-accent"><option>sky</option><option>coral</option><option>mango</option><option>mint</option></select>,</div>
+              <div class="in2"><label for="c-theme">theme</label>: ThemeMode.<select id="c-theme"><option>dark</option><option>light</option></select>,</div>
+              <div class="in2"><label for="c-app">app</label>: <select id="c-app"><option value="6ammart">SixAmMart</option><option value="stackfood">StackFood</option><option value="6valley">SixValley</option><option value="efood">EFood</option></select>(),</div>
+              <div class="in1">),</div>
+              <div>);</div>
             </div>
+            <p class="console" id="console" role="status">Change a highlighted value to hot reload.</p>
+          </div>
+          <div class="stage" aria-hidden="true">
+            <div class="phone" id="phone"></div>
+            <p class="chip chip-a"></p>
+            <p class="chip chip-b"></p>
           </div>
         </div>
+      </section>
 
-        <div class="section" id="skill">
-          <div class="container">
-            <div class="h4 text-center mb-4 title">Professional Skills</div>
-            <div class="card aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-              <div class="card-body">
-                <div class="row">
-                  
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">Flutter</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div><span class="progress-value">90%</span>
-                      </div>
-                    </div>
-                  </div>
-                    
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">Dart</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div><span class="progress-value">80%</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">Android</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 80%;"></div><span class="progress-value">80%</span>
-                      </div>
-                    </div>
-                  </div>
-         
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">Java</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div><span class="progress-value">90%</span>
-                      </div>
-                    </div>
-                  </div>
-                    
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">Kotlin</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 70%;"></div><span class="progress-value">70%</span>
-                      </div>
-                    </div>
-                  </div>
-                    
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">Python</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%;"></div><span class="progress-value">60%</span>
-                      </div>
-                    </div>
-                  </div>
-                    
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">Firebase</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 90%;"></div><span class="progress-value">90%</span>
-                      </div>
-                    </div>
-                  </div>
-                    
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">Git</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 85%;"></div><span class="progress-value">85%</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge"> C </span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 50%;"></div><span class="progress-value">50%</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge">C#</span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 40%;"></div><span class="progress-value">40%</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge"> HTML </span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 50%;"></div><span class="progress-value">50%</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge"> CSS </span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 30%;"></div><span class="progress-value">30%</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="col-md-6">
-                    <div class="progress-container progress-primary"><span class="progress-badge"> JavaScript </span>
-                      <div class="progress">
-                        <div class="progress-bar progress-bar-primary aos-init" data-aos="progress-full" data-aos-offset="10" data-aos-duration="2000" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100" style="width: 60%;"></div><span class="progress-value">60%</span>
-                      </div>
-                    </div>
-                  </div>
-                    
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="section" id="experience">
-          <div class="container">
-            <div class="h4 text-center mb-4 title">Experiences</div>
-            <div class="card aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-              <div class="card-body">
-                <div class="row">
-                  <div class="col-md-12">
-                    <div class="h5">6amTech</div>
-                    <div class="category">Sr. Software Engineer</div>
-                    <div class="text-muted mb-2">October 2020 to Running <strong>(5 years+)</strong></div>
-                    <div class="h6">Role</div>
-                    <ul>
-                      <li><strong>Lead &amp; Stack Lead</strong> – Led the service team and the Flutter stack, ensuring efficient collaboration and technical excellence.</li>
-                      <li><strong>Lead Flutter Developer</strong> – Developed and maintained core apps for major products like 6amMart, StackFood, 6valley, eFood, HexaMart, and GroFresh.</li>
-                      <li><strong>Client &amp; Cross-Team Collaboration</strong> – Analyzed client requirements, coordinated with business, design, and backend teams, and managed smooth project handovers.</li>
-                      <li><strong>Meetings &amp; Service Oversight</strong> – Conducted regular meetings with developers and clients, ensuring timely delivery, client satisfaction, and quality support.</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="section" id="portfolio">
-          <div class="container">
-            <div class="row">
-              <div class="col-md-6 ml-auto mr-auto">
-                <div class="h4 text-center mb-4 title">Portfolio</div>
-                <div class="nav-align-center">
-                  <ul class="nav nav-pills nav-pills-primary" role="tablist">
-                    <li class="nav-item"><a class="nav-link d-flex justify-content-center align-items-center active" data-toggle="tab" href="#ios" role="tablist" aria-label="Flutter">
-                      <svg class="icon-flutter" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                        <path d="M13.503 2.001l-10 10 3.083 3.083 13.08-13.083h-6.163zm-.006 9.198L8.122 16.62 13.494 22h6.189l-5.387-5.4 5.389-5.4h-6.188z"></path>
-                      </svg>
-                    </a></li>
-                    <li class="nav-item"><a class="nav-link" data-toggle="tab" href="#android" role="tablist"><i class="fa fa-android" aria-hidden="true"></i></a></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-            <div class="tab-content gallery mt-5">
-
-              <div class="tab-pane" id="android">
-                <div class="ml-auto mr-auto">
-                  <div class="row">
-
-                    <div class="col-md-6">
-                      <div class="cc-porfolio-image img-raised aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/byJOQ" target="_blank">
-                        <figure class="cc-effect"><img src="./images/3.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Blood Management</div>
-                              <p>Android Development</p>
-                          </figcaption>
-                        </figure>
-                      </a></div>
-                      <div class="cc-porfolio-image img-raised aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/fBFMS" target="_blank">
-                        <figure class="cc-effect"><img src="./images/2.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">E-Commerce App</div>
-                            <p>Android Development</p>
-                          </figcaption>
-                        </figure>
-                      </a></div>
-                    </div>
-
-                    <div class="col-md-6">
-                      <div class="cc-porfolio-image img-raised aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/oyH28" target="_blank">
-                        <figure class="cc-effect"><img src="./images/1.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Hostel Management</div>
-                            <p>Android Development</p>
-                          </figcaption>
-                        </figure></a>
-                      </div>
-                      <div class="cc-porfolio-image img-raised aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://play.google.com/store/apps/details?id=com.ashek.polytechniccgpacalculator" target="_blank">
-                        <figure class="cc-effect"><img src="./images/5.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Polytechnic CGPA Calculator</div>
-                            <p>Android Development</p>
-                          </figcaption>
-                        </figure></a>
-                      </div>
-                    </div>
-
-                    <div class="col-md-6">
-                      <div class="cc-porfolio-image img-raised aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/uyCV4" target="_blank">
-                        <figure class="cc-effect"><img src="./images/7.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">GamePlay</div>
-                            <p>Android Development</p>
-                          </figcaption>
-                        </figure></a>
-                      </div>
-                      <div class="cc-porfolio-image img-raised aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/nLQUV" target="_blank">
-                        <figure class="cc-effect"><img src="./images/6.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Daily Expense Note</div>
-                            <p>Android Development</p>
-                          </figcaption>
-                        </figure></a>
-                      </div>
-                    </div>
-
-                    <div class="col-md-6">
-                      <div class="cc-porfolio-image img-raised aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/chAOW" target="_blank">
-                        <figure class="cc-effect"><img src="./images/4.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Feni</div>
-                            <p>Android Development</p>
-                          </figcaption>
-                        </figure></a>
-                      </div>
-                      
-                    </div>
-
-                  </div>
-                </div>
-              </div>
-              
-              <div class="tab-pane active" id="ios" role="tabpanel">
-                <div class="ml-auto mr-auto">
-                  <div class="row">
-          
-                    <div class="col-md-6">
-                      <div class="cc-porfolio-image img-raised aos-init aos-animate" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/fkAM7" target="_blank">
-                        <figure class="cc-effect"><img src="./images/101.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Polytechnic CGPA Calculator</div>
-                            <p>Flutter Development</p>
-                          </figcaption>
-                        </figure>
-                      </a></div>
-                      <div class="cc-porfolio-image img-raised aos-init aos-animate" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/gzFOR" target="_blank">
-                        <figure class="cc-effect"><img src="./images/102.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Flash Chat</div>
-                            <p>Flutter Development</p>
-                          </figcaption>
-                        </figure>
-                      </a></div>
-                    </div>
-
-                    <div class="col-md-6">
-                      <div class="cc-porfolio-image img-raised aos-init aos-animate" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/qrGQR" target="_blank">
-                        <figure class="cc-effect"><img src="./images/103.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Bitcoin Ticker</div>
-                            <p>Flutter Development</p>
-                          </figcaption>
-                        </figure>
-                      </a></div>
-                      <div class="cc-porfolio-image img-raised aos-init aos-animate" data-aos="fade-up" data-aos-anchor-placement="top-bottom"><a href="https://www.shorturl.at/fhvAR" target="_blank">
-                        <figure class="cc-effect"><img src="./images/104.jpg" alt="Image">
-                          <figcaption>
-                            <div class="h4">Todoey</div>
-                            <p>Flutter Development</p>
-                          </figcaption>
-                        </figure>
-                      </a></div>
-                    </div>
-                
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="section" id="education">
-          <div class="container cc-education">
-            <div class="h4 text-center mb-4 title">Education</div>
-
-            <div class="card">
-              <div class="row">
-                <div class="col-md-3 bg-primary aos-init" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                  <div class="card-body cc-education-header">
-                    <p>2021 - 2024</p>
-                    <div class="h5">Bachelor of Science</div>
-                  </div>
-                </div>
-                <div class="col-md-9 aos-init" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                  <div class="card-body">
-                    <div class="h5">Computer Science and Engineering</div>
-                    <p class="category">Northern University Bangladesh</p>
-                    <p>Program: BSc in CSE<br> Region: Dhaka<br> CGPA: <strong>3.37</strong> (Out of 4.00)<br></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="card">
-              <div class="row">
-                <div class="col-md-3 bg-primary aos-init" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                  <div class="card-body cc-education-header">
-                    <p>2016 - 2020</p>
-                    <div class="h5">Diploma in Engineering</div>
-                  </div>
-                </div>
-                <div class="col-md-9 aos-init" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                  <div class="card-body">
-                    <div class="h5">Computer Science and Technology</div>
-                    <p class="category">Feni Computer Institute, Feni</p>
-                    <p>Program: Diploma in CST<br>Board: BTEB<br> CGPA: <strong>3.90</strong> (Out of 4.00)<br></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div class="card">
-              <div class="row">
-                <div class="col-md-3 bg-primary aos-init" data-aos="fade-right" data-aos-offset="50" data-aos-duration="500">
-                  <div class="card-body cc-education-header">
-                    <p>2015 - 2016</p>
-                    <div class="h5">SSC</div>
-                  </div>
-                </div>
-                <div class="col-md-9 aos-init" data-aos="fade-left" data-aos-offset="50" data-aos-duration="500">
-                  <div class="card-body">
-                    <div class="h5">Science</div>
-                    <p class="category">Al Helal Academy Sonagazi, Feni</p>
-                    <p>Program: Secondary School Certificate<br> Board: Cumilla<br> GPA: <strong>4.83</strong> (Out of 5.00)<br></p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-        <div class="section" id="co-curricular">
-          <div class="container">
-            <div class="h4 text-center mb-4 title">Co-Curricular Activities</div>
-            <div class="card co-curricular-card aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-              <div class="card-body">
-                <ul class="co-curricular-list mb-0">
-                  <li>Participating in the <strong>Inter-Department Programming Contest</strong> at <strong>FCI</strong></li>
-                  <li>Solved <strong>1000+ Problems</strong> in <strong>HackerRank</strong></li>
-                  <li><strong>President</strong> at <strong>6amTech Sports Club</strong></li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="section" id="language-proficiency">
-          <div class="container">
-            <div class="h4 text-center mb-4 title">Language Proficiency</div>
-            <div class="card language-card aos-init" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
-              <div class="card-body">
-                <div class="row text-center text-md-left">
-                  <div class="col-md-6 language-item">
-                    <div class="h5 mb-2">Bengali</div>
-                    <p class="text-muted mb-0">Native</p>
-                  </div>
-                  <div class="col-md-6 language-item">
-                    <div class="h5 mb-2">English</div>
-                    <p class="text-muted mb-0">IELTS Score: 6.5</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="section" id="reference">
-          <div class="container cc-reference">
-            <div class="h4 mb-4 text-center title">References</div>
-            <div class="card aos-init" data-aos="zoom-in">
-              <div class="row">
-
-                <div class="col-lg-6 col-md-6 pb-2">
-                  <p class="h5 ">Shamim Ahmed</p>
-                  <p class="category">Senior App Developer</p>
-                  <p>At<br>E.B. Solutions Ltd<br>Email: Shamim04091997@gmail.com<br>Mobile: +8801690261920</p>
-                </div>
-
-                <div class="col-lg-6 col-md-6">
-                  <p class="h5">Nipon Roy</p>
-                  <p class="category">CTO and Co-Founder</p>
-                  <p>At<br>6amTech<br>Email: nipon@6amtech.com<br>Mobile: +8801747413273</p>
-                </div>
-
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="section" id="contact">
-          <div class="cc-contact-information" style="background-image: url(./images/ashek.png;);">
-            <div class="container">
-              <div class="cc-contact">
-                <div class="row">
-                  <div class="col-md-9">
-                    <div class="card mb-0 aos-init" data-aos="zoom-in">
-                      <div class="h4 text-center title">Contact Me</div>
-                      <div class="row">
-
-                        <div class="col-md-6">
-                          <div class="card-body">
-                            <form action="https://formspree.io/mgewpqnv" method="POST">
-                              <div class="p pb-3"><strong>Feel free to contact me</strong></div>
-                              <div class="row mb-3">
-                                <div class="col">
-                                  <div class="input-group"><span class="input-group-addon"><i class="fa fa-user-circle"></i></span>
-                                    <input class="form-control" type="text" name="name" placeholder="Name" required="required">
-                                  </div>
-                                </div>
-                              </div>
-                              <div class="row mb-3">
-                                <div class="col">
-                                  <div class="input-group"><span class="input-group-addon"><i class="fa fa-file-text"></i></span>
-                                    <input class="form-control" type="text" name="Subject" placeholder="Subject" required="required">
-                                  </div>
-                                </div>
-                              </div>
-                              <div class="row mb-3">
-                                <div class="col">
-                                  <div class="input-group"><span class="input-group-addon"><i class="fa fa-envelope"></i></span>
-                                    <input class="form-control" type="email" name="_replyto" placeholder="E-mail" required="required">
-                                  </div>
-                                </div>
-                              </div>
-                              <div class="row mb-3">
-                                <div class="col">
-                                  <div class="form-group">
-                                    <textarea class="form-control" name="message" placeholder="Your Message" required="required"></textarea>
-                                  </div>
-                                </div>
-                              </div>
-                              <div class="row">
-                                <div class="col">
-                                  <button class="btn btn-primary" type="submit">Send</button>
-                                </div>
-                              </div>
-                            </form>
-                          </div>
-                        </div>
-
-                        <div class="col-md-6">
-                          <div class="card-body">
-                            <p class="mb-0"><strong>Address</strong></p>
-                            <p class="pb-2">House 46-47, Road 2/A, Block D, Mirpur 12, Dhaka</p>
-                            <p class="mb-0"><strong>Phone</strong></p>
-                            <p class="pb-2">+8801879762951</p>
-                            <p class="mb-0"><strong>Email</strong></p>
-                            <p>ashekelahe.me@gmail.com</p>
-                          </div>
-                        </div>
-
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
+      <div class="marquee" aria-hidden="true">
+        <ul><li>Flutter</li><li>Dart</li><li>Android</li><li>iOS</li><li>Firebase</li><li>Laravel</li><li>PostgreSQL</li><li>MySQL</li><li>Redis</li><li>gRPC</li><li>GitHub Actions</li><li>Sentry</li></ul>
       </div>
-    </div>
 
-    <footer class="footer">
-      <div class="container text-center">
-        <a class="cc-facebook btn btn-link" href="http://facebook.com/Ashek.Official" target="_blank"><i class="fa fa-facebook fa-2x " aria-hidden="true"></i></a>
-        <a class="cc-twitter btn btn-link " href="https://twitter.com/ElaheAshek" target="_blank"><i class="fa fa-twitter fa-2x " aria-hidden="true"></i></a>
-        <a class="cc-instagram btn btn-link" href="https://www.instagram.com/ashek_elahe" target="_blank"><i class="fa fa-instagram fa-2x" aria-hidden="true"></i></a>
-        <a class="cc-linkedin btn btn-link" href="https://linkedin.com/in/ashek-elahe" target="_blank"><i class="fa fa-linkedin fa-2x" aria-hidden="true"></i></a>
-      </div>
-      <div class="h4 title text-center">Ashek Elahe</div>
-      <div class="text-center text-muted">
-        <p><span>© Copyright <a href="http://facebook.com/ashek.official" target="_blank">Ashek Elahe</a> 2026</span></p>
-      </div>
-    </footer>
+      <section id="about" class="wrap">
+        <h2>About</h2>
+        <div class="about">
+          <p class="big">I’ve delivered 5+ cross-platform apps with their backend APIs, from the first client conversation through to release and support.</p>
+          <p>Day to day that means Flutter and Dart on the front, SQL with PostgreSQL and MySQL behind it, GitHub Actions for delivery, and profiling and monitoring tools to keep it all fast. I’m currently pursuing an MSc in Computer Science Engineering in Hungary.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>people on the team I led</dt><dd>12</dd></div>
+          <div><dt>cross-platform apps delivered</dt><dd>5+</dd></div>
+          <div><dt>project milestones delivered</dt><dd>1000+</dd></div>
+          <div><dt>performance improvement</dt><dd>almost 20%</dd></div>
+        </dl>
+      </section>
 
-    <script src="./js/jquery.3.2.1.min.js.download"></script>
-    <script src="./js/popper.min.js.download"></script>
-    <script src="./js/bootstrap.min.js.download"></script>
-    <script src="./js/now-ui-kit.js.download"></script>
-    <script src="./js/aos.js.download"></script>
-    <script src="./js/main.js.download"></script>
-    <script>
-      (function () {
-        var ageEl = document.getElementById("age");
-        if (!ageEl) return;
-        var birthStr = ageEl.getAttribute("data-birthdate");
-        if (!birthStr) return;
-        var birthDate = new Date(birthStr + "T00:00:00");
-        if (isNaN(birthDate.getTime())) return;
+      <section id="experience" class="wrap">
+        <h2>Experience</h2>
+        <div class="job">
+          <div class="job-head">
+            <h3>6amTech</h3>
+            <p>Senior Software Engineer</p>
+            <p class="meta">Oct 2020 – Jul 2026<br>Dhaka, Bangladesh</p>
+          </div>
+          <ul class="work">
+              <li><h4>Led the team</h4><p>Ran a twelve-member cross-functional team, handling communication, delegation and progress tracking to deliver 1000+ project milestones on deadline without losing code quality.</p></li>
+              <li><h4>Owned the architecture</h4><p>Oversaw the stack and architectural decisions for 5+ iOS and Android apps, improving performance by almost 20% and keeping backends consistent across e-commerce products.</p></li>
+              <li><h4>Shipped releases</h4><p>Planned, executed and monitored projects from inception to delivery with GitHub Actions pipelines and agile methods.</p></li>
+              <li><h4>Fixed what was slow or broken</h4><p>Diagnosed issues with Dart DevTools, Firebase Performance Monitoring and Sentry to improve stability and performance.</p></li>
+              <li><h4>Turned requirements into plans</h4><p>Gathered and evaluated client requirements, then translated them into technical specifications and development plans.</p></li>
+              <li><h4>Kept clients close</h4><p>Maintained client relationships through regular communication, progress updates and feedback sessions.</p></li>
+              <li><h4>Handed over cleanly</h4><p>Prepared documentation, ran knowledge transfer sessions and made sure post-deployment support was ready.</p></li>
+          </ul>
+        </div>
+      </section>
 
-        var today = new Date();
-        var age = today.getFullYear() - birthDate.getFullYear();
-        var monthDiff = today.getMonth() - birthDate.getMonth();
-        if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
-          age -= 1;
-        }
-        ageEl.textContent = String(age);
-      })();
-    </script>
-   
+      <section id="projects" class="wrap">
+        <h2>Projects</h2>
+        <p class="sub">The marketplace products were built at 6amTech, which sells them on CodeCanyon as <a href="https://codecanyon.net/user/sixamtech/portfolio" target="_blank" rel="noopener">sixamtech</a>.</p>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="codecanyon" aria-pressed="false">On CodeCanyon</button>
+          <button type="button" data-filter="ecommerce" aria-pressed="false">E-commerce</button>
+          <button type="button" data-filter="food" aria-pressed="false">Food delivery</button>
+          <button type="button" data-filter="fintech" aria-pressed="false">Finance</button>
+          <button type="button" data-filter="tools" aria-pressed="false">Tools</button>
+          <span id="filter-count" role="status"></span>
+        </div>
+        <div class="projects">
+          <article class="project" id="project-6ammart" data-tags="codecanyon ecommerce food">
+            <div class="project-text">
+              <p class="meta">Multi-vendor e-commerce <span>2024</span></p>
+              <h3>6amMart</h3>
+              <p>One platform for many kinds of business: grocery, food, parcel and more, with Flutter apps and a web version.</p>
+              <p>Integrated the APIs behind admin, vendor, delivery and customer operations.</p>
+              <ul class="tags"><li>Flutter</li><li>Web</li><li>REST APIs</li></ul>
+              <div class="project-links">
+                <a class="btn btn-line" href="https://codecanyon.net/item/6ammart-multivendor-food-grocery-ecommerce-parcel-pharmacy-delivery-app-with-admin-website/36772112" target="_blank" rel="noopener" aria-label="6amMart: View on CodeCanyon (opens in a new tab)">View on CodeCanyon <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+                <p class="companions">Also listed: <a href="https://codecanyon.net/item/6ammart-store-app/36772173" target="_blank" rel="noopener">Vendor app</a></p>
+              </div>
+            </div>
+            <div class="project-art" data-screen="6ammart" aria-hidden="true"></div>
+          </article>
+          <article class="project" id="project-stackfood" data-tags="codecanyon food">
+            <div class="project-text">
+              <p class="meta">Multi-restaurant food delivery <span>Mar – Aug 2021</span></p>
+              <h3>StackFood</h3>
+              <p>A multi-vendor food delivery system with customer, delivery and store apps, plus a web version.</p>
+              <p>Integrated APIs for real-time order and vendor management.</p>
+              <ul class="tags"><li>Flutter</li><li>Web</li><li>Real-time orders</li></ul>
+              <div class="project-links">
+                <a class="btn btn-line" href="https://codecanyon.net/item/stackfood-multi-restaurant-food-delivery-app-with-laravel-admin-and-restaurant-panel-v10/33571750" target="_blank" rel="noopener" aria-label="StackFood: View on CodeCanyon (opens in a new tab)">View on CodeCanyon <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+                <p class="companions">Also listed: <a href="https://codecanyon.net/item/stackfood-multi-restaurant-food-ordering-restaurant-app-v10/33935777" target="_blank" rel="noopener">Restaurant app</a>, <a href="https://codecanyon.net/item/stackfood-multi-restaurant-delivery-man-app-v10/33571770" target="_blank" rel="noopener">Delivery app</a></p>
+              </div>
+            </div>
+            <div class="project-art" data-screen="stackfood" aria-hidden="true"></div>
+          </article>
+          <article class="project" id="project-6valley" data-tags="codecanyon ecommerce">
+            <div class="project-text">
+              <p class="meta">Multi-vendor e-commerce <span>Jan – Apr 2021</span></p>
+              <h3>6valley</h3>
+              <p>An e-commerce platform that runs as a single store or a multi-vendor marketplace, with seller and delivery apps.</p>
+              <p>Connected product, order and user flows through APIs.</p>
+              <ul class="tags"><li>Flutter</li><li>Seller app</li><li>REST APIs</li></ul>
+              <div class="project-links">
+                <a class="btn btn-line" href="https://codecanyon.net/item/6valley-multivendor-ecommerce-complete-ecommerce-mobile-app-web-and-admin-panel/31448597" target="_blank" rel="noopener" aria-label="6valley: View on CodeCanyon (opens in a new tab)">View on CodeCanyon <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+                <p class="companions">Also listed: <a href="https://codecanyon.net/item/6valley-ecommerce-delivery-man-mobile-app/36085041" target="_blank" rel="noopener">Delivery app</a></p>
+              </div>
+            </div>
+            <div class="project-art" data-screen="6valley" aria-hidden="true"></div>
+          </article>
+          <article class="project" id="project-efood" data-tags="codecanyon food">
+            <div class="project-text">
+              <p class="meta">Single-vendor food delivery <span>Nov 2020 – Feb 2021</span></p>
+              <h3>eFood</h3>
+              <p>A food delivery system for one restaurant business, with customer, delivery, kitchen and table apps, plus web.</p>
+              <p>Integrated APIs for orders, kitchen flow and table service.</p>
+              <ul class="tags"><li>Flutter</li><li>Web</li><li>Kitchen and table apps</li></ul>
+              <div class="project-links">
+                <a class="btn btn-line" href="https://codecanyon.net/item/efood-food-delivery-system-with-laravel-admin-panel-delivery-man-app-v10/30320338" target="_blank" rel="noopener" aria-label="eFood: View on CodeCanyon (opens in a new tab)">View on CodeCanyon <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+              </div>
+            </div>
+            <div class="project-art" data-screen="efood" aria-hidden="true"></div>
+          </article>
+        </div>
+        <div class="minis">
+          <article class="mini" data-tags="tools">
+            <h3>Auto Translation Tool</h3>
+            <p class="meta">Internal tool at 6amTech</p>
+            <p>Translates entire files at once. It cut a month-long manual localization process to several hours.</p>
+            <span class="note">Internal, not public</span>
+          </article>
+          <article class="mini" data-tags="fintech">
+            <h3>Projonmo16</h3>
+            <p class="meta">Financial tracking app</p>
+            <p>A Flutter app for a network of 22 members to save and invest together, with real-time installment tracking.</p>
+            <span class="note">Private community app</span>
+          </article>
+          <article class="mini" data-tags="fintech">
+            <h3>Monthly Savings</h3>
+            <p class="meta">Installment tracking app, Oct – Dec 2023</p>
+            <p>Tracks monthly savings and installments for members, with Firebase for data storage.</p>
+            <span class="note">Private app</span>
+          </article>
+          <article class="mini" data-tags="codecanyon ecommerce">
+            <h3>GroFresh</h3>
+            <p class="meta">Grocery and pharmacy store</p>
+            <p>A 6amTech product I also worked on, for grocery, pharmacy and other stores.</p>
+            <a class="text-link" href="https://codecanyon.net/item/grofresh-grocery-pharmacy-ecommerce-store-app-and-web-with-laravel-admin-panel-delivery-app/32791631" target="_blank" rel="noopener" aria-label="GroFresh: View on CodeCanyon (opens in a new tab)">View on CodeCanyon <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </article>
+          <article class="mini" data-tags="codecanyon ecommerce">
+            <h3>Hexacom</h3>
+            <p class="meta">Single-vendor e-commerce</p>
+            <p>A 6amTech product I also worked on: a store app with website, admin panel and delivery app.</p>
+            <a class="text-link" href="https://codecanyon.net/item/emarket-ecommerce-app-with-laravel-admin-panel-delivery-man-app/31157454" target="_blank" rel="noopener" aria-label="Hexacom: View on CodeCanyon (opens in a new tab)">View on CodeCanyon <svg class="i" aria-hidden="true"><use href="#i-out"/></svg></a>
+          </article>
+        </div>
+        <details class="archive">
+          <summary>Earlier apps (11)</summary>
+          <ul>
+            <li><a href="https://www.shorturl.at/fkAM7" target="_blank" rel="noopener"><img src="images/projects/cgpa-calculator-flutter.webp" alt="" width="800" height="487" loading="lazy"><span><b>Polytechnic CGPA Calculator</b> Flutter</span></a></li>
+            <li><a href="https://www.shorturl.at/gzFOR" target="_blank" rel="noopener"><img src="images/projects/flash-chat.webp" alt="" width="800" height="487" loading="lazy"><span><b>Flash Chat</b> Flutter</span></a></li>
+            <li><a href="https://www.shorturl.at/qrGQR" target="_blank" rel="noopener"><img src="images/projects/bitcoin-ticker.webp" alt="" width="800" height="487" loading="lazy"><span><b>Bitcoin Ticker</b> Flutter</span></a></li>
+            <li><a href="https://www.shorturl.at/fhvAR" target="_blank" rel="noopener"><img src="images/projects/todoey.webp" alt="" width="800" height="487" loading="lazy"><span><b>Todoey</b> Flutter</span></a></li>
+            <li><a href="https://www.shorturl.at/byJOQ" target="_blank" rel="noopener"><img src="images/projects/blood-management.webp" alt="" width="800" height="487" loading="lazy"><span><b>Blood Management</b> Android</span></a></li>
+            <li><a href="https://www.shorturl.at/fBFMS" target="_blank" rel="noopener"><img src="images/projects/e-commerce-app.webp" alt="" width="800" height="487" loading="lazy"><span><b>E-Commerce App</b> Android</span></a></li>
+            <li><a href="https://github.com/ashek-elahe/FCI-Hostel-Management" target="_blank" rel="noopener"><img src="images/projects/hostel-management.webp" alt="" width="800" height="487" loading="lazy"><span><b>Hostel Management</b> Android</span></a></li>
+            <li><div><img src="images/projects/cgpa-calculator-android.webp" alt="" width="800" height="487" loading="lazy"><span><b>Polytechnic CGPA Calculator</b> Android</span></div></li>
+            <li><a href="https://www.shorturl.at/uyCV4" target="_blank" rel="noopener"><img src="images/projects/gameplay.webp" alt="" width="800" height="487" loading="lazy"><span><b>GamePlay</b> Android</span></a></li>
+            <li><a href="https://www.shorturl.at/nLQUV" target="_blank" rel="noopener"><img src="images/projects/daily-expense-note.webp" alt="" width="800" height="487" loading="lazy"><span><b>Daily Expense Note</b> Android</span></a></li>
+            <li><a href="https://www.shorturl.at/chAOW" target="_blank" rel="noopener"><img src="images/projects/feni.webp" alt="" width="800" height="487" loading="lazy"><span><b>Feni</b> Android</span></a></li>
+          </ul>
+        </details>
+      </section>
+
+      <section id="skills" class="wrap">
+        <h2>Skills</h2>
+        <div class="skills">
+          <div class="skill-row"><h3>Mobile</h3><ul class="tags"><li>Flutter</li><li>Dart</li><li>Java</li><li>Android</li><li>iOS</li><li>GetX</li><li>Provider</li><li>Play Store</li><li>App Store</li></ul></div>
+          <div class="skill-row"><h3>Backend and data</h3><ul class="tags"><li>PHP</li><li>Laravel</li><li>SQL</li><li>PostgreSQL</li><li>MySQL</li><li>MongoDB</li><li>Redis</li><li>Firebase</li><li>gRPC</li><li>API integration</li><li>Meta WhatsApp Cloud API</li><li>aaPanel</li></ul></div>
+          <div class="skill-row"><h3>Quality and delivery</h3><ul class="tags"><li>GitHub Actions</li><li>CI/CD</li><li>Automated testing</li><li>Profiling</li><li>Performance optimization</li><li>Troubleshooting</li><li>Dart DevTools</li><li>Sentry</li><li>DataDog</li><li>Firebase Monitoring</li><li>Git</li><li>GitHub</li><li>Bitbucket</li></ul></div>
+          <div class="skill-row"><h3>Engineering foundations</h3><ul class="tags"><li>System design</li><li>SOLID principles</li><li>Algorithms</li><li>Machine learning</li><li>Artificial intelligence</li></ul></div>
+          <div class="skill-row"><h3>Leadership and process</h3><ul class="tags"><li>Team leadership</li><li>Project management</li><li>Client management</li><li>Requirement analysis</li><li>Communication</li><li>Problem solving</li><li>Agile</li><li>Jira</li><li>Confluence</li><li>Figma</li></ul></div>
+        </div>
+      </section>
+
+      <section id="education" class="wrap">
+        <h2>Education</h2>
+        <ol class="edu">
+          <li><span class="meta">Present</span><div><h3>MSc in Computer Science Engineering</h3><p>University of Gyor</p></div></li>
+          <li><span class="meta">Dec 2023</span><div><h3>BSc in Computer Science and Engineering</h3><p>Northern University Bangladesh</p></div></li>
+          <li><span class="meta">Jul 2020</span><div><h3>Diploma in Computer Science and Technology</h3><p>Feni Computer Institute</p></div></li>
+        </ol>
+        <div class="extras">
+          <div><h3>Languages</h3><p>Bengali, native</p><p>English, IELTS 6.5 overall (IDP Education, Oct 2025)</p></div>
+          <div><h3>Volunteering</h3><p>President, 6amTech Sports Club</p><p class="meta">Oct 2021 – Jul 2026</p></div>
+          <div><h3>References</h3><p>Available on request</p></div>
+        </div>
+      </section>
+
+      <section id="contact" class="wrap">
+        <div class="contact">
+        <div>
+          <h2>Contact</h2>
+          <p class="big">Have a role or a project in mind? Send me a message.</p>
+          <p class="line"><a href="mailto:ashekelahe.me@gmail.com">ashekelahe.me@gmail.com</a> <button type="button" class="copy" data-copy-email>Copy</button></p>
+          <p class="line"><a href="tel:+36709061221">+36 70 906 1221</a></p>
+          <p class="line">Budapest, Hungary</p>
+          <div class="social">
+            <a href="https://github.com/ashek-elahe" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://linkedin.com/in/ashek-elahe" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://twitter.com/ElaheAshek" target="_blank" rel="noopener">Twitter</a>
+            <a href="https://www.instagram.com/ashek_elahe" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://facebook.com/ashek.official" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+        <form action="https://formspree.io/mgewpqnv" method="POST" id="contact-form">
+          <label>Name <input type="text" name="name" autocomplete="name" required></label>
+          <label>Email <input type="email" name="_replyto" autocomplete="email" required></label>
+          <label>Subject <input type="text" name="Subject" required></label>
+          <label>Message <textarea name="message" rows="5" required></textarea></label>
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-status" role="status"></p>
+        </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap">© 2026 Ashek Elahe</footer>
+
+    <dialog id="palette" aria-label="Search and commands">
+      <input type="text" id="palette-input" placeholder="Search sections, projects and actions" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list" aria-label="Search sections, projects and actions" autocomplete="off">
+      <ul id="palette-list" role="listbox" aria-label="Results"></ul>
+    </dialog>
+    <div id="toast" role="status"></div>
+
+    <script src="js/app.js"></script>
   </body>
 </html>

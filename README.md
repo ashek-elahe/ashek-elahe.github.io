@@ -1,27 +1,21 @@
 # ashek-elahe.github.io
 
-Personal portfolio website built with HTML, CSS, and JavaScript using the Now UI Kit (Bootstrap-based). Deployed on GitHub Pages.
+Personal portfolio website built with HTML, CSS, and JavaScript. Deployed on GitHub Pages.
 
-Live site: `https://ashek-elahe.github.io/`
+Live site: `https://ashek.dev/`
 
 ## Overview
 
-This is a static portfolio with sections like About, Skills, Portfolio, Experience, Education, References, and Contact. It is designed to be simple to edit and deploy.
-
-## Tech Stack
-
-- HTML5
-- CSS3
-- JavaScript
-- Bootstrap / Now UI Kit
+A static, single-page portfolio with no framework and no build step. The hero is a small "hot reload" editor: changing the accent, theme or app in the code updates the phone preview and the page.
 
 ## Project Structure
 
-- `index.html`: Main page and content
-- `css/`: Stylesheets
-- `js/`: Scripts and UI libraries
-- `images/`: Images and icons
-- `CNAME`: Custom domain (if configured)
+- `index.html`: All content
+- `css/style.css`: Styles; colours are variables at the top
+- `js/app.js`: Hero editor, command palette (Cmd/Ctrl+K), project filters, contact form
+- `images/`: Portrait and project thumbnails
+- `AshekElaheCV.pdf`: CV behind the "Download CV" button
+- `CNAME`: Custom domain
 
 ## Run Locally
 
@@ -35,13 +29,10 @@ Then visit `http://localhost:8080`.
 
 ## Customize Content
 
-Edit `index.html` to update:
-
-- Header title, subtitle, and social links
-- About section text
-- Skills, portfolio items, and experience
-- Language proficiency and co-curricular activities
-- Contact details
+- Text, links, skills and experience: edit `index.html`
+- Add a project: copy an `<article class="project">` or `<article class="mini">` block. Its `data-tags` value controls which filters show it
+- App screens in the hero and project cards: edit the `apps` object in `js/app.js`
+- CV: replace `AshekElaheCV.pdf`, keeping the file name
 
 ## Deploy
 
